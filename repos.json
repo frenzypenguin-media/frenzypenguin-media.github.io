@@ -245,6 +245,30 @@
     "pushed_at": "10/25/2026 21:51:16"
   },
   {
+    "name": "meteo-ics",
+    "full_name": "neohiro/meteo-ics",
+    "html_url": "https://github.com/neohiro/meteo-ics",
+    "description": "Autonomous weather, astronomical & atmospheric calendar engine — delivers precision forecasts, AQI, UV, pollen, moon phases & road hazards to any calendar app via .ics / WebCal.",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "language": "JavaScript",
+    "topics": [
+      "air-quality",
+      "apps-script",
+      "astronomy",
+      "calendar",
+      "copernicus",
+      "forecast",
+      "google-calendar",
+      "icalendar",
+      "noaa",
+      "open-meteo",
+      "weather",
+      "webcal"
+    ],
+    "pushed_at": "10/15/2026 18:08:27"
+  },
+  {
     "name": "ubuntu",
     "full_name": "neohiro/ubuntu",
     "html_url": "https://github.com/neohiro/ubuntu",
@@ -316,7 +340,7 @@
     "forks_count": 0,
     "language": "JavaScript",
     "topics": [],
-    "pushed_at": "12/07/2026 06:31:12"
+    "pushed_at": "12/14/2026 06:29:27"
   },
   {
     "name": "neohiro",
@@ -390,30 +414,6 @@
     "language": "Python",
     "topics": [],
     "pushed_at": "10/16/2026 18:12:08"
-  },
-  {
-    "name": "meteo-ics",
-    "full_name": "neohiro/meteo-ics",
-    "html_url": "https://github.com/neohiro/meteo-ics",
-    "description": "Autonomous weather, astronomical & atmospheric calendar engine — delivers precision forecasts, AQI, UV, pollen, moon phases & road hazards to any calendar app via .ics / WebCal.",
-    "stargazers_count": 0,
-    "forks_count": 0,
-    "language": "JavaScript",
-    "topics": [
-      "air-quality",
-      "apps-script",
-      "astronomy",
-      "calendar",
-      "copernicus",
-      "forecast",
-      "google-calendar",
-      "icalendar",
-      "noaa",
-      "open-meteo",
-      "weather",
-      "webcal"
-    ],
-    "pushed_at": "10/15/2026 18:08:27"
   },
   {
     "name": "repo-audit",
