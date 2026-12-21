@@ -48,7 +48,7 @@
       "gui",
       "proxy"
     ],
-    "pushed_at": "12/05/2026 14:52:01"
+    "pushed_at": "12/19/2026 14:51:55"
   },
   {
     "name": "BlackGlass",
@@ -68,6 +68,36 @@
       "virtual-worlds"
     ],
     "pushed_at": "10/02/2026 05:56:51"
+  },
+  {
+    "name": "lora-multiboot",
+    "full_name": "neohiro/lora-multiboot",
+    "html_url": "https://github.com/neohiro/lora-multiboot",
+    "description": "Role-aware multi-slot firmware platform for single-radio LoRa devices: progressive provisioning, non-destructive system updates, and one SX1262 serving Meshtastic and MeshCore together.",
+    "stargazers_count": 5,
+    "forks_count": 0,
+    "language": "C++",
+    "topics": [
+      "bootloader",
+      "esp32",
+      "firmware",
+      "firmware-update",
+      "ham-radio",
+      "heltec",
+      "iot",
+      "lora",
+      "lorawan",
+      "mesh-networking",
+      "meshcore",
+      "meshtastic",
+      "meshtastic-firmware",
+      "multiboot",
+      "off-grid",
+      "repeater",
+      "reticulum",
+      "sx1262"
+    ],
+    "pushed_at": "10/17/2026 20:41:33"
   },
   {
     "name": "Cripple-NetStrip",
@@ -94,36 +124,6 @@
       "windows"
     ],
     "pushed_at": "11/07/2026 08:53:02"
-  },
-  {
-    "name": "lora-multiboot",
-    "full_name": "neohiro/lora-multiboot",
-    "html_url": "https://github.com/neohiro/lora-multiboot",
-    "description": "Role-aware multi-slot firmware platform for single-radio LoRa devices: progressive provisioning, non-destructive system updates, and one SX1262 serving Meshtastic and MeshCore together.",
-    "stargazers_count": 4,
-    "forks_count": 0,
-    "language": "C++",
-    "topics": [
-      "bootloader",
-      "esp32",
-      "firmware",
-      "firmware-update",
-      "ham-radio",
-      "heltec",
-      "iot",
-      "lora",
-      "lorawan",
-      "mesh-networking",
-      "meshcore",
-      "meshtastic",
-      "meshtastic-firmware",
-      "multiboot",
-      "off-grid",
-      "repeater",
-      "reticulum",
-      "sx1262"
-    ],
-    "pushed_at": "10/17/2026 20:41:33"
   },
   {
     "name": "lora-sniffer",
@@ -340,7 +340,7 @@
     "forks_count": 0,
     "language": "JavaScript",
     "topics": [],
-    "pushed_at": "12/14/2026 06:29:27"
+    "pushed_at": "12/21/2026 06:29:24"
   },
   {
     "name": "neohiro",
