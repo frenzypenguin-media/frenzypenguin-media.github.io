@@ -5,7 +5,7 @@
     "html_url": "https://github.com/neohiro/ExploitProtection",
     "description": "Windows Exploit Protection Settings (Ultimate) GUI",
     "stargazers_count": 85,
-    "forks_count": 10,
+    "forks_count": 11,
     "language": "Python",
     "topics": [
       "anonymous",
@@ -36,7 +36,7 @@
     "full_name": "neohiro/dnscrypt-proxy-gui",
     "html_url": "https://github.com/neohiro/dnscrypt-proxy-gui",
     "description": "Graphical user interface for dnscrypt-proxy",
-    "stargazers_count": 30,
+    "stargazers_count": 31,
     "forks_count": 2,
     "language": "Python",
     "topics": [
@@ -48,7 +48,7 @@
       "gui",
       "proxy"
     ],
-    "pushed_at": "12/19/2026 14:51:55"
+    "pushed_at": "12/26/2026 14:52:05"
   },
   {
     "name": "BlackGlass",
@@ -149,6 +149,26 @@
     "pushed_at": "10/04/2026 10:25:09"
   },
   {
+    "name": "HoneyScan",
+    "full_name": "neohiro/HoneyScan",
+    "html_url": "https://github.com/neohiro/HoneyScan",
+    "description": "Passive Honeypot for Home Networks",
+    "stargazers_count": 3,
+    "forks_count": 1,
+    "language": "Python",
+    "topics": [
+      "cybersecurity",
+      "home-network",
+      "honeypot",
+      "ids",
+      "intrusion-detection",
+      "network-security",
+      "python",
+      "security-tools"
+    ],
+    "pushed_at": "09/18/2026 05:05:18"
+  },
+  {
     "name": "linux",
     "full_name": "neohiro/linux",
     "html_url": "https://github.com/neohiro/linux",
@@ -205,26 +225,6 @@
       "waveshare"
     ],
     "pushed_at": "10/04/2026 10:47:51"
-  },
-  {
-    "name": "HoneyScan",
-    "full_name": "neohiro/HoneyScan",
-    "html_url": "https://github.com/neohiro/HoneyScan",
-    "description": "Passive Honeypot for Home Networks",
-    "stargazers_count": 2,
-    "forks_count": 0,
-    "language": "Python",
-    "topics": [
-      "cybersecurity",
-      "home-network",
-      "honeypot",
-      "ids",
-      "intrusion-detection",
-      "network-security",
-      "python",
-      "security-tools"
-    ],
-    "pushed_at": "09/18/2026 05:05:18"
   },
   {
     "name": "auto-resume",
@@ -340,7 +340,7 @@
     "forks_count": 0,
     "language": "JavaScript",
     "topics": [],
-    "pushed_at": "12/21/2026 06:29:24"
+    "pushed_at": "12/28/2026 06:30:45"
   },
   {
     "name": "neohiro",
